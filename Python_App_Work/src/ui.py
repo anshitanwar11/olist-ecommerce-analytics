@@ -25,6 +25,19 @@ CSS = """<style>
 .kpi-v{font-size:1.55rem!important;white-space:nowrap}
 .kpi,[class*="st-key-card_"]{border:1px solid #CFD8F3!important}
 [data-testid="stMetric"]{background:#fff;border:1px solid #CFD8F3;border-top:5px solid #4F46C8;border-radius:12px;padding:12px 14px}
+/* readable even if the host uses the dark theme */
+:root{color-scheme:light}
+.stApp,[data-testid="stAppViewContainer"]{background:#F6F8FF!important;color:#14204F}
+[data-testid="stSidebarNav"]{display:none}
+section[data-testid="stSidebar"]{background:#E4EBFB!important}
+section[data-testid="stSidebar"] *{color:#14204F!important}
+[data-testid="stMain"] :is([data-testid="stWidgetLabel"] *,[data-testid="stMarkdownContainer"] :is(p,li,strong),h1,h2,h3){color:#14204F}
+.hero2 :is(h1,p){color:#fff!important}
+[data-baseweb="input"],[data-baseweb="input"] *,[data-baseweb="select"] div,[data-testid="stNumberInput"] button,[data-testid="stTextInput"] input{background-color:#fff!important;color:#14204F!important;-webkit-text-fill-color:#14204F}
+[data-baseweb="popover"] :is(ul,li){background:#fff!important;color:#14204F!important}
+[data-testid="stBaseButton-secondary"],[data-testid="stBaseButton-secondaryFormSubmit"]{background:#fff!important;border:1px solid #4F46C8!important}
+[data-testid="stBaseButton-secondary"] *{color:#14204F!important}
+[data-testid="stBaseButton-primary"] p,[data-testid="stBaseButton-primaryFormSubmit"] p{color:#fff!important}
 </style>"""
 
 def setup(title):

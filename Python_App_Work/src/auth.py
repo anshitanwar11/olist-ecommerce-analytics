@@ -18,6 +18,10 @@ def require_login():
     users=_users()
     if st.session_state.get('logged_in') and st.session_state.get('user') in users:
         with st.sidebar:
+            for path, label in [('app.py','🏠 Home'),('pages/1_Business_Overview.py','📋 Business Overview'),('pages/2_Insights.py','📊 Insights'),
+                                ('pages/3_Predict.py','🔮 Predict'),('pages/4_Model.py','🎯 Model')]:
+                st.page_link(path, label=label)
+            st.divider()
             st.caption(f"Signed in as **{st.session_state['user']}**")
             if st.button('Log out'):
                 st.session_state.clear(); st.rerun()
